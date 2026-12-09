@@ -1,12 +1,102 @@
 {
-  "generated": "2026-12-08T11:40:45.978Z",
-  "count": 2532,
+  "generated": "2026-12-09T12:23:13.174Z",
+  "count": 2534,
   "failed": [
     "lilianweng",
     "deepmind",
     "jiqizhixin"
   ],
   "items": [
+    {
+      "title": "数据集 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "date": "2026-12-09T05:52:48.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p><strong>版本：</strong><a href=\"https://github.com/simonw/datasette/releases/tag/1.0a48\">datasette 1.0a48</a></p> <p>Datasette alpha 系列的又一个重要功能版本：</p><ul>",
+      "category": "大牛"
+    },
+    {
+      "title": "dbshare.town通过AT协议和Bluesky发布SQLite数据库",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "date": "2026-12-09T04:01:29.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p><a href=\"https://dbshare.town/\">dbshare.town</a>由 Alex Garcia 打造，是一个简洁的新平台，用于在 Bluesky 的<a href=\"https://atproto.com\">AT 协议</a>分布式社交网络上共享 SQLite 数据库。",
+      "category": "大牛"
+    },
+    {
+      "title": "Datasette JSON API（Datasette 圣诞倒数第 8 天）",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "date": "2026-12-08T23:58:28.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo\">Datasette JSON API（Datasette 圣诞倒数第 8 天）</a></strong></p>&lt;a href=\"https://docs.datasette.io/en/late的视频简介",
+      "category": "大牛"
+    },
+    {
+      "title": "Earshot：语音转文字，内容保存在您的设备上",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "date": "2026-12-08T22:38:00.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot：语音转文字，内容仅保存在您的设备上</a></strong></p> 我<a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">写了一篇",
+      "category": "大牛"
+    },
+    {
+      "title": "SPECTER3：用于科学搜索和专利检索的嵌入",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "date": "2026-12-08T20:06:21.000Z",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "description": "",
+      "category": "机构"
+    },
+    {
+      "title": "引用 Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "date": "2026-12-08T19:17:25.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<blockquote cite=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\"><p>从今天起，我们<a href=\"https://www.anthropic.com/legal/aup\">的使用政策将</a>禁止使用 Claude 进行开发。",
+      "category": "大牛"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "2026-12-08T18:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "2026-12-08T08:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "2026-12-08T05:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "数据集0.65.7",
+      "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "date": "2026-12-08T03:34:43.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p><strong>版本：</strong><a href=\"https://github.com/simonw/datasette/releases/tag/0.65.7\">datasette 0.65.7</a></p> <blockquote><ul><li>修复了因向非可写罐装发出 POST 请求而导致的异常",
+      "category": "大牛"
+    },
     {
       "title": "Hub 上的后量子 SSH",
       "url": "https://huggingface.co/blog/ssh-post-quantum",
@@ -22,38 +112,38 @@
       "date": "2026-12-07T23:57:32.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">具备推理功能的 LLM CLI 工具、OpenAI 端点以及与 Datasette 的集成（Datasette 圣诞倒数第 7 天）</a></strong></p>我已扩展",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">具备推理功能、OpenAI端点并与Datasette集成的LLM CLI工具（Datasette圣诞倒数第7天）</a></strong></p>我已扩展",
       "category": "大牛"
     },
     {
-      "title": "一款通过 Cohere Transcribe 2 进行实时转录的网页应用程序",
+      "title": "一款通过 Cohere Transcribe 2 进行实时转写的网页应用程序",
       "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
       "date": "2026-12-07T21:46:56.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p>Cohere今天上午<a href=\"https://cohere.com/blog/transcribe-2\">发布了全新的Transcribe 2系列</a>语音转文本模型——两个模型，一个全尺寸模型和一个“nano”变体，均在",
+      "description": "<p>Cohere今天上午<a href=\"https://cohere.com/blog/transcribe-2\">发布了全新的Transcribe 2系列</a>语音转文本模型——两个模型，一个全尺寸模型和一个“nano”版本，均在",
       "category": "大牛"
     },
     {
-      "title": "数据集-llm 0.3a0",
+      "title": "datasette-llm 0.3a0",
       "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
       "date": "2026-12-07T07:03:41.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><strong>版本：</strong><a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.3a0\">datasette-llm 0.3a0</a></p> <blockquote><ul><li>具有新<code>manage-llm-models权</code>限的用户",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.3a0\">datasette-llm 0.3a0</a></p> <blockquote> <ul> <li>Users with the new <code>manage-llm-models</code> permission can choose the default model for each purpose, and which models are allowed or blocked, ",
       "category": "大牛"
     },
     {
-      "title": "LLM UI 的“味道”及如何避免",
+      "title": "LLM UI Smells & How to Avoid Them",
       "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
       "date": "2026-12-07T05:33:18.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI 的“坏味道”及其避免方法</a></strong></p> 每个人都熟悉 LLM 生成文本的特征——“",
+      "description": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p> Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.simonwillison.net/llm-c",
       "category": "大牛"
     },
     {
-      "title": "立即购买适用于所有型号的线束转接器！",
+      "title": "Harness Adapters for All, Now!",
       "url": "https://huggingface.co/blog/harness-adapters-for-all",
       "date": "2026-12-07T00:00:00.000Z",
       "source": "Hugging Face",
@@ -62,12 +152,84 @@
       "category": "机构"
     },
     {
-      "title": "Datasette 应用 - 根据您在 Datasette 中的数据构建自定义 HTML+JS 应用（Datasette 圣诞倒数第 6 天）",
+      "title": "氪大事 | 性生活次数腰斩，三分之一的年轻人一次都没有过？",
+      "url": "https://www.36kr.com/v-video/4102153871349384",
+      "date": "2026-12-07T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "《柳叶刀》最新数据，年轻人越来越不行了？  [氪星研究所](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "氪星研究所",
+      "url": "https://www.36kr.com/user/5307570",
+      "date": "2026-12-07T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "先做底座，再做AI：一家国产GPU公司的六年",
+      "url": "https://adx.36kr.com/api/ad/click?sign=9c349eed2b9084fb966c1237529f3163&param.redirectUrl=aHR0cHM6Ly8zNmtyLmNvbS92aWRlby80MDk2NDI1MTA0MzExMjk4&param.adsdk=lbK2RHyigLhnKVuGVnFL0odOxTvGrRPAWQ6PDxZoefx7E-JZJWNnyOT7HIOZalsFqv21iZPg-40202lf0_ZAuw",
+      "date": "2026-12-07T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "象帝先GPU张珩：国产GPU，硬件拿到了「入场券」，软件决定未来走多远",
+      "category": "中文媒体"
+    },
+    {
+      "title": "李宁投资、好时收购，巨头们盯上了蛋白质生意",
+      "url": "https://www.36kr.com/p/4104845362071046",
+      "date": "2026-12-07T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "体育健身新趋势",
+      "url": "https://www.36kr.com/motif/327687471105",
+      "date": "2026-12-07T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "体坛经济观察",
+      "url": "https://www.36kr.com/user/5899379",
+      "date": "2026-12-07T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104845872760578",
+      "url": "https://www.36kr.com/p/4104845872760578",
+      "date": "2026-12-07T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[海外营收高增长、汇兑损失却超预期，上市公司遭遇了什么](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "专精特新-生物医药",
+      "url": "https://www.36kr.com/motif/1846746003540870",
+      "date": "2026-12-07T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
       "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
       "date": "2026-12-06T21:40:29.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette 应用 - 根据您在 Datasette 中的数据构建自定义 HTML+JS 应用（Datasette 圣诞倒数第 6 天）</a></strong></p>Datasette 应用是",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p> Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them contr",
       "category": "大牛"
     },
     {
@@ -195,15 +357,6 @@
       "sourceId": "simonwillison",
       "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p> <p>The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p> <ul> <li>GraphQL queries now run as the signed-in actor, so they work ",
       "category": "大牛"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "date": "2026-12-03T15:55:32.000Z",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "description": "",
-      "category": "机构"
     },
     {
       "title": "$1",
@@ -350,96 +503,6 @@
       "category": "机构"
     },
     {
-      "title": "4103397368956418",
-      "url": "https://www.36kr.com/p/4103397368956418",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "企业金融新动向",
-      "url": "https://www.36kr.com/motif/327690289153",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4093609935880707",
-      "url": "https://ai.36kr.com/p/4093609935880707",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103401126708996",
-      "url": "https://www.36kr.com/p/4103401126708996",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[Meta重做「豆瓣同城」，这次能成吗？](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103429119002112",
-      "url": "https://www.36kr.com/p/4103429119002112",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103437818807808",
-      "url": "https://www.36kr.com/p/4103437818807808",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[年尾怎么安排？来香港逛一场有温度的科技“思想集市”！](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103378107827974",
-      "url": "https://www.36kr.com/p/4103378107827974",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[26岁，他靠“喂AI数据”身家16亿](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "商业人物追踪",
-      "url": "https://www.36kr.com/motif/327687618561",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "36氪的朋友们",
-      "url": "https://www.36kr.com/user/375349",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103385586845190",
-      "url": "https://www.36kr.com/p/4103385586845190",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[Claude一口气连破8大世纪猜想，横扫数论界](https://www",
-      "category": "中文媒体"
-    },
-    {
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
       "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
       "date": "2026-12-01T23:59:01.000Z",
@@ -510,6 +573,105 @@
       "sourceId": "simonwillison",
       "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a45\">datasette 1.0a45</a></p> <p>This alpha introduces a major new feature: <strong>many-to-many relationship</strong> display and editing across both tables and row pages.</p> <p>The <a href=\"https://docs.data",
       "category": "大牛"
+    },
+    {
+      "title": "4093609935880707",
+      "url": "https://ai.36kr.com/p/4093609935880707",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104847244920583",
+      "url": "https://www.36kr.com/p/4104847244920583",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[喝水也要算蛋白量，年轻人严肃进入“大蛋白时代”了](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104829715105544",
+      "url": "https://www.36kr.com/p/4104829715105544",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[中国大模型内幕：200人掌控核心权力，清北天才徘徊在门外](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "人工智能·AI",
+      "url": "https://www.36kr.com/motif/327686782977",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "凤凰网科技",
+      "url": "https://www.36kr.com/user/1883322323",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104830040672002",
+      "url": "https://www.36kr.com/p/4104830040672002",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[市值140亿港元，珞石机器人港股IPO不到5个月冲击A股](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "直通IPO",
+      "url": "https://www.36kr.com/user/5807375",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104829515777544",
+      "url": "https://www.36kr.com/p/4104829515777544",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[江苏苏州冲出一家IPO，服务于华海清科、汇川技术，计划募资2",
+      "category": "中文媒体"
+    },
+    {
+      "title": "又有公司IPO了",
+      "url": "https://www.36kr.com/motif/1654013433018759",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "格隆汇新股",
+      "url": "https://www.36kr.com/user/5683392",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104824295982852",
+      "url": "https://www.36kr.com/p/4104824295982852",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[马斯克的千亿芯片梦，正迎来最艰难时刻](https://www",
+      "category": "中文媒体"
     },
     {
       "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -584,51 +746,6 @@
       "category": "机构"
     },
     {
-      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "date": "2026-11-29T23:58:09.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p>I made <a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">my second appearance</a> on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">our conversation back in April",
-      "category": "大牛"
-    },
-    {
-      "title": "sqlite-utils 4.2.2",
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "date": "2026-11-29T22:28:22.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.2.2\">sqlite-utils 4.2.2</a></p> <p>A pretty sizable bugfix release for <a href=\"https://sqlite-utils.datasette.io/\">sqlite-utils</a>, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed ",
-      "category": "大牛"
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "date": "2026-11-28T17:45:40.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/",
-      "category": "大牛"
-    },
-    {
-      "title": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "date": "2026-11-28T06:28:23.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p> <p>I don't like pie charts or donut charts, so I left them out of <a href=\"https://charts.datasette.io\">datasette-charts</a> - but then I needed to build a p",
-      "category": "大牛"
-    },
-    {
-      "title": "datasette-charts 0.5a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-      "date": "2026-11-28T02:50:55.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.5a0\">datasette-charts 0.5a0</a></p> <p>After some extensive prototyping, I added three new chart types to Datasette Charts:</p> <ul> <li><a href=\"https://charts.datasette.io/gallery/#calendar_heatmap\">",
-      "category": "大牛"
-    },
-    {
       "title": "Evaluating agents entirely on the Hub",
       "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
       "date": "2026-11-28T00:00:00.000Z",
@@ -636,15 +753,6 @@
       "sourceId": "huggingface",
       "description": "",
       "category": "机构"
-    },
-    {
-      "title": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "date": "2026-11-27T23:57:17.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p> <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Cl",
-      "category": "大牛"
     },
     {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -702,7 +810,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "date": "2026-11-24T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -711,7 +819,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "date": "2026-11-24T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -828,15 +936,6 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "date": "2026-11-19T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/business/learn/pr-scans-demo",
       "date": "2026-11-19T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -856,6 +955,15 @@
     {
       "title": "$1",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "date": "2026-11-19T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
       "date": "2026-11-19T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -927,7 +1035,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
       "date": "2026-11-18T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -936,7 +1044,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
       "date": "2026-11-18T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -1593,7 +1701,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
+      "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
       "date": "2026-11-02T18:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -1602,7 +1710,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
+      "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
       "date": "2026-11-02T18:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -2700,7 +2808,16 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
+      "url": "https://openai.com/index/ringg",
+      "date": "2026-09-23T12:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
       "date": "2026-09-23T12:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -2718,16 +2835,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/ringg",
-      "date": "2026-09-23T12:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/sam-altman-un-security-council-remarks",
+      "url": "https://openai.com/index/harvey-from-context-to-confidence-with-astra",
       "date": "2026-09-23T12:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -3870,7 +3978,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
+      "url": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands",
       "date": "2026-08-10T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -3879,7 +3987,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands",
+      "url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
       "date": "2026-08-10T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -4428,6 +4536,15 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/bio-bug-bounty",
+      "date": "2026-07-09T10:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/gpt-5-6",
       "date": "2026-07-09T10:00:00.000Z",
       "source": "OpenAI Blog",
@@ -4438,15 +4555,6 @@
     {
       "title": "$1",
       "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
-      "date": "2026-07-09T10:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/bio-bug-bounty",
       "date": "2026-07-09T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -4518,7 +4626,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/australian-payments-plus",
+      "url": "https://openai.com/index/mufg",
       "date": "2026-07-07T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -4527,7 +4635,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/mufg",
+      "url": "https://openai.com/index/australian-payments-plus",
       "date": "2026-07-07T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -4608,20 +4716,20 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug",
-      "date": "2026-06-30T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/genebench-pro/case-studies",
       "date": "2026-06-30T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
       "description": "",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/core-dump-epidemiology-data-infrastructure-bug",
+      "date": "2026-06-30T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
       "category": "机构"
     },
     {
@@ -4779,7 +4887,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/daybreak-securing-the-world",
+      "url": "https://openai.com/index/patch-the-planet",
       "date": "2026-06-22T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -4788,7 +4896,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/patch-the-planet",
+      "url": "https://openai.com/index/daybreak-securing-the-world",
       "date": "2026-06-22T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -4968,15 +5076,6 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/using-codex-to-simulate-black-holes",
-      "date": "2026-06-11T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/bbva",
       "date": "2026-06-11T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -4987,6 +5086,15 @@
     {
       "title": "$1",
       "url": "https://openai.com/index/supporting-eu-trustworthy-ai-ecosystem",
+      "date": "2026-06-11T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/using-codex-to-simulate-black-holes",
       "date": "2026-06-11T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5184,7 +5292,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/public-policy-agenda",
+      "url": "https://openai.com/index/frontier-safety-blueprint",
       "date": "2026-06-03T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5193,7 +5301,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/frontier-safety-blueprint",
+      "url": "https://openai.com/index/public-policy-agenda",
       "date": "2026-06-03T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5310,7 +5418,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs",
       "date": "2026-06-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5319,7 +5427,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon",
       "date": "2026-06-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5409,7 +5517,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/warp",
+      "url": "https://openai.com/index/election-safeguards-2026",
       "date": "2026-05-27T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5418,7 +5526,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/election-safeguards-2026",
+      "url": "https://openai.com/index/warp",
       "date": "2026-05-27T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5472,7 +5580,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/virgin-atlantic",
+      "url": "https://openai.com/index/gartner-2026-agentic-coding-leader",
       "date": "2026-05-22T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5481,7 +5589,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gartner-2026-agentic-coding-leader",
+      "url": "https://openai.com/index/virgin-atlantic",
       "date": "2026-05-22T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5499,6 +5607,15 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture",
+      "date": "2026-05-20T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/ramp",
       "date": "2026-05-20T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -5509,15 +5626,6 @@
     {
       "title": "$1",
       "url": "https://openai.com/index/the-next-phase-of-education-for-countries",
-      "date": "2026-05-20T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture",
       "date": "2026-05-20T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5697,7 +5805,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/autoscout24",
+      "url": "https://openai.com/index/nvidia",
       "date": "2026-05-12T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5706,7 +5814,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/nvidia",
+      "url": "https://openai.com/index/autoscout24",
       "date": "2026-05-12T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5841,6 +5949,15 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/introducing-b2b-signals",
+      "date": "2026-05-06T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/singular-bank",
       "date": "2026-05-06T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -5858,29 +5975,11 @@
       "category": "机构"
     },
     {
-      "title": "$1",
-      "url": "https://openai.com/index/introducing-b2b-signals",
-      "date": "2026-05-06T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
       "title": "Adding Benchmaxxer Repellant to the Open ASR Leaderboard",
       "url": "https://huggingface.co/blog/open-asr-leaderboard-private-data",
       "date": "2026-05-06T00:00:00.000Z",
       "source": "Hugging Face",
       "sourceId": "huggingface",
-      "description": "",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/gpt-5-5-instant-system-card",
-      "date": "2026-05-05T10:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
       "description": "",
       "category": "机构"
     },
@@ -5895,6 +5994,15 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/gpt-5-5-instant-system-card",
+      "date": "2026-05-05T10:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/gpt-5-5-instant",
       "date": "2026-05-05T10:00:00.000Z",
       "source": "OpenAI Blog",
@@ -5904,7 +6012,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/advancing-youth-safety-in-emea",
+      "url": "https://openai.com/index/new-ways-to-buy-chatgpt-ads",
       "date": "2026-05-05T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -5913,7 +6021,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/new-ways-to-buy-chatgpt-ads",
+      "url": "https://openai.com/index/advancing-youth-safety-in-emea",
       "date": "2026-05-05T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -6093,20 +6201,20 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-gpt-5-5",
-      "date": "2026-04-23T11:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/gpt-5-5-system-card",
       "date": "2026-04-23T11:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
       "description": "",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/introducing-gpt-5-5",
+      "date": "2026-04-23T11:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
       "category": "机构"
     },
     {
@@ -6138,7 +6246,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/academy/workspace-agents",
+      "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
       "date": "2026-04-22T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -6156,7 +6264,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-workspace-agents-in-chatgpt",
+      "url": "https://openai.com/academy/workspace-agents",
       "date": "2026-04-22T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -6318,6 +6426,24 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/academy/research",
+      "date": "2026-04-10T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/academy/managers",
+      "date": "2026-04-10T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/academy/sales",
       "date": "2026-04-10T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -6327,61 +6453,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/academy/applications-of-ai",
-      "date": "2026-04-10T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/academy/customer-success",
-      "date": "2026-04-10T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/academy/search-and-deep-research",
-      "date": "2026-04-10T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/academy/marketing",
-      "date": "2026-04-10T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/academy/what-is-ai",
-      "date": "2026-04-10T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/academy/image-generation",
-      "date": "2026-04-10T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/academy/projects",
+      "url": "https://openai.com/academy/prompting",
       "date": "2026-04-10T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -6399,7 +6471,34 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/academy/projects",
+      "date": "2026-04-10T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/academy/working-with-files",
+      "date": "2026-04-10T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/academy/customer-success",
+      "date": "2026-04-10T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/academy/marketing",
       "date": "2026-04-10T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -6426,6 +6525,33 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/academy/personalization",
+      "date": "2026-04-10T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/academy/what-is-ai",
+      "date": "2026-04-10T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/academy/search-and-deep-research",
+      "date": "2026-04-10T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/academy/finance",
       "date": "2026-04-10T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -6435,52 +6561,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/academy/research",
-      "date": "2026-04-10T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/academy/prompting",
-      "date": "2026-04-10T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/academy/skills",
-      "date": "2026-04-10T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/academy/data-analysis",
-      "date": "2026-04-10T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/academy/writing",
-      "date": "2026-04-10T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/academy/personalization",
+      "url": "https://openai.com/academy/applications-of-ai",
       "date": "2026-04-10T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -6498,7 +6579,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/academy/managers",
+      "url": "https://openai.com/academy/data-analysis",
       "date": "2026-04-10T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -6517,6 +6598,33 @@
     {
       "title": "$1",
       "url": "https://openai.com/academy/operations",
+      "date": "2026-04-10T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/academy/skills",
+      "date": "2026-04-10T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/academy/writing",
+      "date": "2026-04-10T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/academy/image-generation",
       "date": "2026-04-10T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -6732,7 +6840,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/update-on-the-openai-foundation",
+      "url": "https://openai.com/index/powering-product-discovery-in-chatgpt",
       "date": "2026-03-24T09:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -6741,7 +6849,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/powering-product-discovery-in-chatgpt",
+      "url": "https://openai.com/index/update-on-the-openai-foundation",
       "date": "2026-03-24T09:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -6975,15 +7083,6 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
-      "date": "2026-03-05T10:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/introducing-gpt-5-4",
       "date": "2026-03-05T10:00:00.000Z",
       "source": "OpenAI Blog",
@@ -6998,6 +7097,15 @@
       "source": "OpenAI Blog",
       "sourceId": "openai",
       "description": "",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
+      "date": "2026-03-05T10:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
       "category": "机构"
     },
     {
@@ -7029,7 +7137,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/the-five-ai-value-models-driving-business-reinvention",
+      "url": "https://openai.com/index/introducing-the-adoption-news-channel",
       "date": "2026-03-05T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7038,7 +7146,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-the-adoption-news-channel",
+      "url": "https://openai.com/index/the-five-ai-value-models-driving-business-reinvention",
       "date": "2026-03-05T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7065,7 +7173,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/axios-allison-murphy",
+      "url": "https://openai.com/index/understanding-ai-and-learning-outcomes",
       "date": "2026-03-04T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7074,7 +7182,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/understanding-ai-and-learning-outcomes",
+      "url": "https://openai.com/index/axios-allison-murphy",
       "date": "2026-03-04T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7092,7 +7200,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-3-instant",
+      "url": "https://openai.com/index/gpt-5-3-instant-system-card",
       "date": "2026-03-03T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7101,7 +7209,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-3-instant-system-card",
+      "url": "https://openai.com/index/gpt-5-3-instant",
       "date": "2026-03-03T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7112,15 +7220,6 @@
       "title": "$1",
       "url": "https://openai.com/index/our-agreement-with-the-department-of-war",
       "date": "2026-02-28T12:30:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/continuing-microsoft-partnership",
-      "date": "2026-02-27T05:30:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
       "description": "$1",
@@ -7147,6 +7246,15 @@
     {
       "title": "$1",
       "url": "https://openai.com/index/amazon-partnership",
+      "date": "2026-02-27T05:30:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/continuing-microsoft-partnership",
       "date": "2026-02-27T05:30:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7443,7 +7551,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-gpt-5-3-codex",
+      "url": "https://openai.com/index/gpt-5-3-codex-system-card",
       "date": "2026-02-05T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7452,7 +7560,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-3-codex-system-card",
+      "url": "https://openai.com/index/introducing-gpt-5-3-codex",
       "date": "2026-02-05T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7542,34 +7650,16 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait",
-      "date": "2026-02-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-no-bell",
-      "date": "2026-02-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook",
-      "date": "2026-02-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-trolling-stone",
+      "date": "2026-02-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait",
       "date": "2026-02-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7587,7 +7677,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-fish-food",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-no-bell",
       "date": "2026-02-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7597,6 +7687,24 @@
     {
       "title": "$1",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-false-witness",
+      "date": "2026-02-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-fish-food",
+      "date": "2026-02-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-silver-lining-playbook",
       "date": "2026-02-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7803,7 +7911,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/edu-for-countries",
+      "url": "https://openai.com/index/how-countries-can-end-the-capability-overhang",
       "date": "2026-01-21T01:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7812,7 +7920,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/how-countries-can-end-the-capability-overhang",
+      "url": "https://openai.com/index/edu-for-countries",
       "date": "2026-01-21T01:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7893,7 +8001,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access",
+      "url": "https://openai.com/index/introducing-chatgpt-go",
       "date": "2026-01-16T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -7902,7 +8010,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-chatgpt-go",
+      "url": "https://openai.com/index/our-approach-to-advertising-and-expanding-access",
       "date": "2026-01-16T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8118,6 +8226,15 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/us-department-of-energy-collaboration",
+      "date": "2025-12-18T11:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/updating-model-spec-with-teen-protections",
       "date": "2025-12-18T11:00:00.000Z",
       "source": "OpenAI Blog",
@@ -8136,11 +8253,11 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/us-department-of-energy-collaboration",
-      "date": "2025-12-18T11:00:00.000Z",
+      "url": "https://openai.com/index/gpt-5-2-codex-system-card",
+      "date": "2025-12-18T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
-      "description": "$1",
+      "description": "",
       "category": "机构"
     },
     {
@@ -8150,15 +8267,6 @@
       "source": "OpenAI Blog",
       "sourceId": "openai",
       "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/gpt-5-2-codex-system-card",
-      "date": "2025-12-18T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "",
       "category": "机构"
     },
     {
@@ -8253,6 +8361,15 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/shipping-sora-for-android-with-codex",
+      "date": "2025-12-12T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/bny",
       "date": "2025-12-12T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -8263,15 +8380,6 @@
     {
       "title": "$1",
       "url": "https://openai.com/index/bbva-collaboration-expansion",
-      "date": "2025-12-12T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/shipping-sora-for-android-with-codex",
       "date": "2025-12-12T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8298,16 +8406,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
-      "date": "2025-12-11T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/ten-years",
+      "url": "https://openai.com/index/disney-sora-agreement",
       "date": "2025-12-11T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8325,7 +8424,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disney-sora-agreement",
+      "url": "https://openai.com/index/podium",
       "date": "2025-12-11T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8334,7 +8433,16 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/podium",
+      "url": "https://openai.com/index/gpt-5-system-card-update-gpt-5-2",
+      "date": "2025-12-11T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/ten-years",
       "date": "2025-12-11T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8478,7 +8586,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/how-confessions-can-keep-language-models-honest",
+      "url": "https://openai.com/index/openai-to-acquire-neptune",
       "date": "2025-12-03T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8487,7 +8595,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/openai-to-acquire-neptune",
+      "url": "https://openai.com/index/how-confessions-can-keep-language-models-honest",
       "date": "2025-12-03T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8532,7 +8640,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/thrive-holdings",
+      "url": "https://openai.com/index/accenture-partnership",
       "date": "2025-12-01T05:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8541,7 +8649,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/accenture-partnership",
+      "url": "https://openai.com/index/thrive-holdings",
       "date": "2025-12-01T05:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8739,7 +8847,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-1-codex-max",
+      "url": "https://openai.com/index/chatgpt-for-teachers",
       "date": "2025-11-19T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8748,7 +8856,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/chatgpt-for-teachers",
+      "url": "https://openai.com/index/gpt-5-1-codex-max",
       "date": "2025-11-19T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8847,7 +8955,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/philips",
+      "url": "https://openai.com/index/gpt-5-1-for-developers",
       "date": "2025-11-13T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8856,7 +8964,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-1-for-developers",
+      "url": "https://openai.com/index/philips",
       "date": "2025-11-13T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8892,7 +9000,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-1",
+      "url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1",
       "date": "2025-11-12T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -8901,7 +9009,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1",
+      "url": "https://openai.com/index/gpt-5-1",
       "date": "2025-11-12T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9036,7 +9144,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-oss-safeguard-technical-report",
+      "url": "https://openai.com/index/introducing-gpt-oss-safeguard",
       "date": "2025-10-29T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9045,7 +9153,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-gpt-oss-safeguard",
+      "url": "https://openai.com/index/gpt-oss-safeguard-technical-report",
       "date": "2025-10-29T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9099,7 +9207,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership",
+      "url": "https://openai.com/index/built-to-benefit-everyone",
       "date": "2025-10-28T06:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9108,7 +9216,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/built-to-benefit-everyone",
+      "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership",
       "date": "2025-10-28T06:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9135,7 +9243,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations",
+      "url": "https://openai.com/index/gpt-5-system-card-sensitive-conversations",
       "date": "2025-10-27T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9144,7 +9252,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-system-card-sensitive-conversations",
+      "url": "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations",
       "date": "2025-10-27T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9459,7 +9567,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-agentkit",
+      "url": "https://openai.com/global-affairs/accelerating-ai-uptake-in-europe",
       "date": "2025-10-06T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9468,7 +9576,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/global-affairs/accelerating-ai-uptake-in-europe",
+      "url": "https://openai.com/index/introducing-agentkit",
       "date": "2025-10-06T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9513,25 +9621,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scam-operations",
-      "date": "2025-10-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2025",
-      "date": "2025-10-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-nine-emdash-line",
       "date": "2025-10-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9549,6 +9639,24 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-prc-linked-abuse",
+      "date": "2025-10-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scam-operations",
+      "date": "2025-10-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-russian-speaking-malware-tooling",
       "date": "2025-10-01T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -9558,7 +9666,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-korean-language-malware-support",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-nine-emdash-line",
       "date": "2025-10-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9567,7 +9675,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-prc-linked-abuse",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-korean-language-malware-support",
       "date": "2025-10-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9585,7 +9693,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/sora-2-system-card",
+      "url": "https://openai.com/index/sora-2",
       "date": "2025-09-30T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9603,7 +9711,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/sora-2",
+      "url": "https://openai.com/index/sora-2-system-card",
       "date": "2025-09-30T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9621,6 +9729,15 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/openai-contract-data-agent",
+      "date": "2025-09-29T13:30:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/openai-gtm-assistant",
       "date": "2025-09-29T13:30:00.000Z",
       "source": "OpenAI Blog",
@@ -9630,7 +9747,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/openai-contract-data-agent",
+      "url": "https://openai.com/index/openai-support-model",
       "date": "2025-09-29T13:30:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9657,16 +9774,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/openai-support-model",
-      "date": "2025-09-29T13:30:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/introducing-parental-controls",
+      "url": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse",
       "date": "2025-09-29T03:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9675,7 +9783,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/combating-online-child-sexual-exploitation-abuse",
+      "url": "https://openai.com/index/introducing-parental-controls",
       "date": "2025-09-29T03:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9972,7 +10080,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/joint-statement-from-openai-and-microsoft",
+      "url": "https://openai.com/index/statement-on-openai-nonprofit-and-pbc",
       "date": "2025-09-11T14:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -9981,7 +10089,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/statement-on-openai-nonprofit-and-pbc",
+      "url": "https://openai.com/index/joint-statement-from-openai-and-microsoft",
       "date": "2025-09-11T14:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -10323,7 +10431,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-new-era-of-work",
+      "url": "https://openai.com/index/introducing-gpt-5-for-developers",
       "date": "2025-08-07T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -10332,7 +10440,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-gpt-5-for-developers",
+      "url": "https://openai.com/index/gpt-5-new-era-of-work",
       "date": "2025-08-07T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -10368,34 +10476,25 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-cursor",
-      "date": "2025-08-07T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/gpt-5-safe-completions",
-      "date": "2025-08-07T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/gpt-5-amgen",
-      "date": "2025-08-07T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/gpt-5-system-card",
+      "date": "2025-08-07T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/gpt-5-first-look",
+      "date": "2025-08-07T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/gpt-5-cursor",
       "date": "2025-08-07T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -10413,7 +10512,16 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/gpt-5-first-look",
+      "url": "https://openai.com/index/gpt-5-amgen",
+      "date": "2025-08-07T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/gpt-5-safe-completions",
       "date": "2025-08-07T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -10458,16 +10566,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/global-affairs/open-weights-and-ai-for-all",
-      "date": "2025-08-05T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
+      "url": "https://openai.com/index/introducing-gpt-oss",
       "date": "2025-08-05T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -10485,7 +10584,16 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-gpt-oss",
+      "url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
+      "date": "2025-08-05T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/global-affairs/open-weights-and-ai-for-all",
       "date": "2025-08-05T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -10719,7 +10827,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-chatgpt-agent",
+      "url": "https://openai.com/index/chatgpt-agent-system-card",
       "date": "2025-07-17T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -10728,7 +10836,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/chatgpt-agent-system-card",
+      "url": "https://openai.com/index/introducing-chatgpt-agent",
       "date": "2025-07-17T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -10746,7 +10854,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/global-affairs/openai-nonprofit-jam",
+      "url": "https://openai.com/index/nonprofit-commission-report",
       "date": "2025-07-17T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -10755,7 +10863,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/nonprofit-commission-report",
+      "url": "https://openai.com/global-affairs/openai-nonprofit-jam",
       "date": "2025-07-17T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -11007,7 +11115,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/emergent-misalignment",
+      "url": "https://openai.com/index/preparing-for-future-ai-capabilities-in-biology",
       "date": "2025-06-18T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -11016,7 +11124,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/preparing-for-future-ai-capabilities-in-biology",
+      "url": "https://openai.com/index/emergent-misalignment",
       "date": "2025-06-18T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -11178,7 +11286,34 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-vague-focus",
+      "date": "2025-06-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda",
+      "date": "2025-06-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scopecreep",
+      "date": "2025-06-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers",
       "date": "2025-06-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -11205,15 +11340,6 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers",
-      "date": "2025-06-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam",
       "date": "2025-06-01T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -11232,25 +11358,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-scopecreep",
-      "date": "2025-06-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda",
-      "date": "2025-06-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-vague-focus",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review",
       "date": "2025-06-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -11502,7 +11610,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/business/learn/collaborate-and-write-with-gpt-4o",
+      "url": "https://openai.com/business/learn/automate-complex-workflows-with-openai-o3",
       "date": "2025-05-08T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -11529,7 +11637,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/business/learn/automate-complex-workflows-with-openai-o3",
+      "url": "https://openai.com/business/learn/collaborate-and-write-with-gpt-4o",
       "date": "2025-05-08T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -11745,20 +11853,20 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/thinking-with-images",
-      "date": "2025-04-16T10:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/o3-o4-mini-system-card",
       "date": "2025-04-16T10:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
       "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/thinking-with-images",
+      "date": "2025-04-16T10:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "",
       "category": "机构"
     },
     {
@@ -11844,7 +11952,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt",
+      "url": "https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt",
       "date": "2025-04-13T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -11862,7 +11970,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt",
+      "url": "https://openai.com/business/learn/prototyping-with-canvas-in-chatgpt",
       "date": "2025-04-13T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -11907,15 +12015,6 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt",
-      "date": "2025-04-08T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/business/learn/strategic-planning-with-chatgpt",
       "date": "2025-04-08T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -11935,6 +12034,15 @@
     {
       "title": "$1",
       "url": "https://openai.com/business/learn/vision-and-voice-in-chatgpt",
+      "date": "2025-04-08T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt",
       "date": "2025-04-08T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -12654,6 +12762,15 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/my-dog-the-math-tutor",
+      "date": "2025-02-04T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/fishing-for-first-timers",
       "date": "2025-02-04T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -12664,15 +12781,6 @@
     {
       "title": "$1",
       "url": "https://openai.com/index/ten-tiny-canvases",
-      "date": "2025-02-04T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/my-dog-the-math-tutor",
       "date": "2025-02-04T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -12735,34 +12843,16 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-iranian-influence-nexus",
+      "date": "2025-02-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors",
-      "date": "2025-02-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-peer-review",
-      "date": "2025-02-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
-      "date": "2025-02-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sponsored-discontent",
       "date": "2025-02-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -12789,6 +12879,15 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sponsored-discontent",
+      "date": "2025-02-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-ghana-election",
       "date": "2025-02-01T00:00:00.000Z",
       "source": "OpenAI Blog",
@@ -12798,7 +12897,16 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-iranian-influence-nexus",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-peer-review",
+      "date": "2025-02-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-task-scam",
       "date": "2025-02-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -12897,6 +13005,15 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/computer-using-agent",
+      "date": "2025-01-23T10:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/introducing-operator",
       "date": "2025-01-23T10:00:00.000Z",
       "source": "OpenAI Blog",
@@ -12911,15 +13028,6 @@
       "source": "OpenAI Blog",
       "sourceId": "openai",
       "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/computer-using-agent",
-      "date": "2025-01-23T10:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "",
       "category": "机构"
     },
     {
@@ -12969,7 +13077,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/announcing-the-stargate-project",
+      "url": "https://openai.com/form/stargate-infrastructure",
       "date": "2025-01-21T13:30:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -12978,7 +13086,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/form/stargate-infrastructure",
+      "url": "https://openai.com/index/announcing-the-stargate-project",
       "date": "2025-01-21T13:30:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -13203,25 +13311,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/sora-system-card",
-      "date": "2024-12-09T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/sora-lyndon-barrois",
-      "date": "2024-12-09T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/put-ai-to-work-for-your-product-team",
       "date": "2024-12-09T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -13240,6 +13330,24 @@
     {
       "title": "$1",
       "url": "https://openai.com/index/sora-vallee-duhamel",
+      "date": "2024-12-09T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/sora-system-card",
+      "date": "2024-12-09T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/put-ai-to-work-for-your-product-team",
       "date": "2024-12-09T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -13851,7 +13959,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-hoax-russian-troll",
       "date": "2024-10-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -13869,34 +13977,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyberav3ngers",
-      "date": "2024-10-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-tort-report",
-      "date": "2024-10-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-rwandan-election-content",
-      "date": "2024-10-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot",
       "date": "2024-10-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -13914,7 +13995,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-hoax-russian-troll",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot",
       "date": "2024-10-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -13923,7 +14004,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment",
       "date": "2024-10-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -13941,7 +14022,34 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter",
+      "date": "2024-10-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024",
+      "date": "2024-10-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-cyberav3ngers",
+      "date": "2024-10-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-rwandan-election-content",
       "date": "2024-10-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -14157,7 +14265,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/o1-genetics",
+      "url": "https://openai.com/index/o1-economics",
       "date": "2024-09-12T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -14175,7 +14283,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/o1-economics",
+      "url": "https://openai.com/index/o1-genetics",
       "date": "2024-09-12T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -14958,7 +15066,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-chatgpt-edu",
+      "url": "https://openai.com/index/introducing-openai-for-nonprofits",
       "date": "2024-05-30T07:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -14967,7 +15075,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-openai-for-nonprofits",
+      "url": "https://openai.com/index/introducing-chatgpt-edu",
       "date": "2024-05-30T07:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -15264,7 +15372,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/approach-to-data-and-ai",
+      "url": "https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online",
       "date": "2024-05-07T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -15273,7 +15381,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online",
+      "url": "https://openai.com/index/approach-to-data-and-ai",
       "date": "2024-05-07T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -15309,16 +15417,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-doppelganger",
-      "date": "2024-05-01T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-iuvm",
       "date": "2024-05-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -15336,7 +15435,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar",
       "date": "2024-05-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -15345,7 +15444,16 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-iuvm",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-doppelganger",
+      "date": "2024-05-01T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage",
       "date": "2024-05-01T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -15399,20 +15507,20 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis",
-      "date": "2024-04-24T00:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/gpt-4-api-general-availability",
       "date": "2024-04-24T00:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
       "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis",
+      "date": "2024-04-24T00:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "",
       "category": "机构"
     },
     {
@@ -15750,7 +15858,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/holiday-extras",
+      "url": "https://openai.com/index/superhuman",
       "date": "2024-03-18T07:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -15768,7 +15876,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/superhuman",
+      "url": "https://openai.com/index/holiday-extras",
       "date": "2024-03-18T07:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -15813,7 +15921,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media",
+      "url": "https://openai.com/index/healthify",
       "date": "2024-03-13T07:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -15822,7 +15930,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/healthify",
+      "url": "https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media",
       "date": "2024-03-13T07:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -15849,15 +15957,6 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/lifespan",
-      "date": "2024-03-06T08:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/match-group",
       "date": "2024-03-06T08:00:00.000Z",
       "source": "OpenAI Blog",
@@ -15868,6 +15967,15 @@
     {
       "title": "$1",
       "url": "https://openai.com/index/paradigm",
+      "date": "2024-03-06T08:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/lifespan",
       "date": "2024-03-06T08:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -16605,7 +16713,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/ironclad",
+      "url": "https://openai.com/index/typeform",
       "date": "2023-10-11T07:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -16623,7 +16731,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/typeform",
+      "url": "https://openai.com/index/ironclad",
       "date": "2023-10-11T07:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -17856,6 +17964,24 @@
     },
     {
       "title": "$1",
+      "url": "https://openai.com/index/be-my-eyes",
+      "date": "2023-03-14T07:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/stripe",
+      "date": "2023-03-14T07:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
       "url": "https://openai.com/index/gpt-4-research",
       "date": "2023-03-14T07:00:00.000Z",
       "source": "OpenAI Blog",
@@ -17874,24 +18000,6 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/stripe",
-      "date": "2023-03-14T07:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
-      "url": "https://openai.com/index/khan-academy",
-      "date": "2023-03-14T07:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/duolingo",
       "date": "2023-03-14T07:00:00.000Z",
       "source": "OpenAI Blog",
@@ -17901,7 +18009,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/be-my-eyes",
+      "url": "https://openai.com/index/khan-academy",
       "date": "2023-03-14T07:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -19566,7 +19674,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/language-model-safety-and-misuse",
+      "url": "https://openai.com/index/economic-impacts",
       "date": "2022-03-03T08:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -19575,7 +19683,7 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/economic-impacts",
+      "url": "https://openai.com/index/language-model-safety-and-misuse",
       "date": "2022-03-03T08:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
@@ -19944,20 +20052,20 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/truthfulqa",
-      "date": "2021-09-08T07:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/helen-toner-joins",
       "date": "2021-09-08T07:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
       "description": "$1",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/truthfulqa",
+      "date": "2021-09-08T07:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "",
       "category": "机构"
     },
     {
@@ -21681,20 +21789,20 @@
     },
     {
       "title": "$1",
-      "url": "https://openai.com/index/openai-and-microsoft",
-      "date": "2016-11-15T08:00:00.000Z",
-      "source": "OpenAI Blog",
-      "sourceId": "openai",
-      "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "$1",
       "url": "https://openai.com/index/exploration",
       "date": "2016-11-15T08:00:00.000Z",
       "source": "OpenAI Blog",
       "sourceId": "openai",
       "description": "",
+      "category": "机构"
+    },
+    {
+      "title": "$1",
+      "url": "https://openai.com/index/openai-and-microsoft",
+      "date": "2016-11-15T08:00:00.000Z",
+      "source": "OpenAI Blog",
+      "sourceId": "openai",
+      "description": "$1",
       "category": "机构"
     },
     {
@@ -21937,7 +22045,7 @@
       "date": null,
       "source": "Anthropic Research",
       "sourceId": "anthropic",
-      "description": "21 posts  Explores how AI can increase the pace of scientific progress through both research and collaborations",
+      "description": "22 posts  Explores how AI can increase the pace of scientific progress through both research and collaborations",
       "category": "机构"
     },
     {
@@ -22040,26 +22148,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103293671589381",
-      "url": "https://www.36kr.com/p/4103293671589381",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[马斯克的世纪合并，死在自己人手里](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103402185246208",
-      "url": "https://www.36kr.com/p/4103402185246208",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[短剧出海：在没有字节跳动的世界｜深氪](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "荣耀与阿里战略签约后的384天",
-      "url": "https://adx.36kr.com/api/ad/click?sign=1a5d2c3295578515e1d6dc074530b2e6&param.redirectUrl=aHR0cHM6Ly8zNmtyLmNvbS9wLzQxMDE5NDU1OTc1OTI4MzM&param.adsdk=UBw1Jxg09YXDlNseC4I888Pe52pe7cICEIigcFBQ1VG9TFDl1b_vnDxWPHS_shs48p27GMX0ExxKlrcj4nYLtw",
+      "title": "天下没有免费的巴菲特",
+      "url": "https://www.36kr.com/p/4104653735855617",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22067,8 +22157,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103322192692742",
-      "url": "https://www.36kr.com/p/4103322192692742",
+      "title": "梁汝波捶碎了字节AI的部门墙",
+      "url": "https://www.36kr.com/p/4104721621370632",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22076,53 +22166,26 @@
       "category": "中文媒体"
     },
     {
-      "title": "4097811565167878",
+      "title": "刚刚，Claude发现太阳系全新大型天体，已藏身16年，体量达冥王星1/3",
+      "url": "https://www.36kr.com/p/4104739230057992",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "3968954216821248",
+      "url": "https://ai.36kr.com/p/3968954216821248",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "2026年度36氪项目推荐卓越投资人评选开启！",
       "url": "https://www.36kr.com/p/4097811565167878",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[2026年度36氪项目推荐卓越投资人评选开启！](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4097288074249218",
-      "url": "https://www.36kr.com/p/4097288074249218",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[不止看资讯，更要看懂市场｜36氪企业全情报社群招募中](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "聚焦移动储能与光储微网，「云能魔方」完成近亿元A轮融资｜36氪首发",
-      "url": "https://www.36kr.com/p/4101948142093318",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
-      "url": "https://www.36kr.com/p/4097308810003457",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[小红书领投、红杉中国押注，AI运动穿戴硬件公司拿下数亿元融资，模块化手表将上市｜硬氪首发](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "小红书领投、红杉中国押注，AI运动穿戴硬件公司拿下数亿元融资，模块化手表将上市｜硬氪首发",
-      "url": "https://www.36kr.com/p/4091600353917572",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "商业策划[走进天能锂电产线：一块电池的较真之道](https://adx",
-      "category": "中文媒体"
-    },
-    {
-      "title": "走进天能锂电产线：一块电池的较真之道",
-      "url": "https://adx.36kr.com/api/ad/click?sign=e132550edf6585c799184e89cc802a6b&param.redirectUrl=aHR0cHM6Ly8zNmtyLmNvbS9wLzQwNjY2MjY2NDUzOTg2NTg&param.adsdk=PIoNoYrtHYDIsfjy11AOHFaOKDlyMr4Wpsyw_ngsJ5pQlbNGq9q6dBgyyVk5KcBH6l-KIDrrlDEOTPr7nPPFTA",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22139,17 +22202,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103375617082883",
-      "url": "https://www.36kr.com/p/4103375617082883",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[大模型2026，谁在领跑谁在陪跑](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "人工智能·AI",
-      "url": "https://www.36kr.com/motif/327686782977",
+      "title": "蓝领招聘成为一门好生意",
+      "url": "https://www.36kr.com/p/4104845687113477",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22157,8 +22211,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103385114396417",
-      "url": "https://www.36kr.com/p/4103385114396417",
+      "title": "互联网新鲜事",
+      "url": "https://www.36kr.com/motif/327689814017",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22166,8 +22220,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "关于消费的一切",
-      "url": "https://www.36kr.com/motif/327685832705",
+      "title": "36氪的朋友们",
+      "url": "https://www.36kr.com/user/375349",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22175,8 +22229,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "观潮新消费",
-      "url": "https://www.36kr.com/user/5365821",
+      "title": "电视台集体迷上AI，是自救还是摆烂？",
+      "url": "https://www.36kr.com/p/4104849210787332",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22184,17 +22238,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103385121818370",
-      "url": "https://www.36kr.com/p/4103385121818370",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[HashiCorp 遭大规模供应链攻击，官方签名凭证疑似失窃，恶意软件恐获有效签名](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "这些产品动向值得关注",
-      "url": "https://www.36kr.com/motif/327686586369",
+      "title": "文娱直播新动向",
+      "url": "https://www.36kr.com/motif/327686029313",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22202,8 +22247,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "极客邦科技InfoQ",
-      "url": "https://www.36kr.com/user/323686438",
+      "title": "文娱Talk",
+      "url": "https://www.36kr.com/user/5769885",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22211,35 +22256,17 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103297044219398",
-      "url": "https://www.36kr.com/p/4103297044219398",
+      "title": "阿里新模型落地LibTV：AI视频战火升级，模型竞争打到了应用层",
+      "url": "https://adx.36kr.com/api/ad/click?sign=73b5b32b788f5635c2b64cdb89cdba59&param.redirectUrl=aHR0cHM6Ly8zNmtyLmNvbS9wLzQxMDMzOTUxNzM3Mjk3OTc&param.adsdk=97odamoG1LVieFPmsehD8gPuKDqSv4fOs7IxBZpRFU0GG-8QYAbncqWMHedrHePKshWqB0ohhinhi8XHm2un7w",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[恒大物业正式易主，太盟三人进入董事会](https://www",
+      "description": "HappyWan，重新定义AI视频“生产力”  商业策划  [科技](https://www",
       "category": "中文媒体"
     },
     {
-      "title": "36氪编辑精选丨一周重磅商业报道盘点 Vol.300 有数据，有观点，有真相，带你回顾过去一周商业大事件。",
-      "url": "https://www.36kr.com/topics/4005611126820995",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[如何利用假期重塑大脑？ 一份实操手册请收下 >>](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "如何利用假期重塑大脑？ 一份实操手册请收下 >>",
-      "url": "https://www.36kr.com/topics/4004162306985863",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[硅谷热钱，涌向AI的新风 AI这次真能进入每个人的生活了？](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "硅谷热钱，涌向AI的新风 AI这次真能进入每个人的生活了？",
-      "url": "https://www.36kr.com/topics/4004158922543235",
+      "title": "字节跳动重回中台化，梁汝波收拢AI大权",
+      "url": "https://www.36kr.com/p/4104847466579719",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22247,26 +22274,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103387694925320",
-      "url": "https://www.36kr.com/p/4103387694925320",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[奔驰大G一年跌80万元？实探北京二手车市场：越是豪车折价越狠，年末生意也难做](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103391438554885",
-      "url": "https://www.36kr.com/p/4103391438554885",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[智驾收费潮：免费没人开，收费谁买单](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "DoNews",
-      "url": "https://www.36kr.com/user/5363153",
+      "title": "字节跳动的版图",
+      "url": "https://www.36kr.com/motif/327686225921",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22274,44 +22283,35 @@
       "category": "中文媒体"
     },
     {
-      "title": "4102153871349384",
-      "url": "https://www.36kr.com/v-video/4102153871349384",
+      "title": "“竞业协议引争议？”大疆的“黄埔军校”困局：出去的人成了对手，留下的人成了加班机器",
+      "url": "https://www.36kr.com/p/4104829721708288",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "2:51  [氪大事 | 性生活次数腰斩，三分之一的年轻人一次都没有过？](https://www",
+      "description": "[大疆的生意，却也随着市场玩家的增多，没有前些年那么好干了。](https://www",
       "category": "中文媒体"
     },
     {
-      "title": "氪星研究所",
-      "url": "https://www.36kr.com/user/5307570",
+      "title": "张一鸣2800亿重仓",
+      "url": "https://www.36kr.com/p/4104845424609025",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "个人观点仅供参考 11小时前  [](https://adx",
+      "description": "[张一鸣给出了通往2030年的时间表。](https://www",
       "category": "中文媒体"
     },
     {
-      "title": "click?sign=2e44b499b505b55f1991d5b19c331f3c&param.redirectUrl=aHR0cHM6Ly8zNmtyLmNvbS9wLzQwOTE5MTA1NjgwMDAxMjk&param.adsdk=Bp43ooj s7TdzQzrFGmBkvs1dZsjQ70LlC12fppKNU7wJBeFZA01rmit4o_3IwXjUPKw7e3neiK_K85mQjgYXA",
-      "url": "https://adx.36kr.com/api/ad/click?sign=2e44b499b505b55f1991d5b19c331f3c&param.redirectUrl=aHR0cHM6Ly8zNmtyLmNvbS9wLzQwOTE5MTA1NjgwMDAxMjk&param.adsdk=Bp43ooj-s7TdzQzrFGmBkvs1dZsjQ70LlC12fppKNU7wJBeFZA01rmit4o_3IwXjUPKw7e3neiK_K85mQjgYXA",
+      "title": "创投圈秘事",
+      "url": "https://www.36kr.com/motif/1654014377589128",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[一块电池的「下半场」：天能把回收做成了第二门主业](https://adx",
+      "description": "",
       "category": "中文媒体"
     },
     {
-      "title": "4103394621507075",
-      "url": "https://www.36kr.com/p/4103394621507075",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[台积电、英特尔、长电，齐赌四大封装路线](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "专精特新-半导体行业",
-      "url": "https://www.36kr.com/motif/1846745555421832",
+      "title": "“钢铁侠”马斯克",
+      "url": "https://www.36kr.com/motif/327686258689",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22328,17 +22328,17 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103370856810247",
-      "url": "https://www.36kr.com/p/4103370856810247",
+      "title": "4104846075037193",
+      "url": "https://www.36kr.com/p/4104846075037193",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[AI 时代，不该用新技术让旧教育跑得更快](https://www",
+      "description": "[一个人加上AI，从做产品走到做生意｜「了不起的OPC」嘉宾金句](https://www",
       "category": "中文媒体"
     },
     {
-      "title": "腾讯研究院",
-      "url": "https://www.36kr.com/user/108218233",
+      "title": "36氪独家",
+      "url": "https://www.36kr.com/motif/971990712381445",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22346,26 +22346,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103395173729797",
-      "url": "https://www.36kr.com/p/4103395173729797",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[阿里新模型落地LibTV：AI视频战火升级，模型竞争打到了应用层](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103353546425858",
-      "url": "https://www.36kr.com/p/4103353546425858",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[价格战最凶的一年，为什么79%的AIoT公司反而增收增利",
-      "category": "中文媒体"
-    },
-    {
-      "title": "物联网智库",
-      "url": "https://www.36kr.com/user/5269576",
+      "title": "36氪AI测评",
+      "url": "https://www.36kr.com/user/6412668",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22373,165 +22355,12 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103348203952009",
-      "url": "https://www.36kr.com/p/4103348203952009",
+      "title": "4104839891027456",
+      "url": "https://www.36kr.com/p/4104839891027456",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[阿里HappyWan45秒的胜利，和视频模型算不过来的账](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103337883637632",
-      "url": "https://www.36kr.com/p/4103337883637632",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[槽点很多，却交出最亮眼成绩单：2026年苹果成存储涨价潮最大受益者](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "王者苹果？",
-      "url": "https://www.36kr.com/motif/327686176769",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "出海是门大生意",
-      "url": "https://www.36kr.com/motif/327687405569",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103345027712515",
-      "url": "https://www.36kr.com/p/4103345027712515",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[重生之成为缝纫女工后我天天穿新衣](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "亿欧新消费",
-      "url": "https://www.36kr.com/user/5891894",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103353081419648",
-      "url": "https://www.36kr.com/p/4103353081419648",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[AI正在终结廉价消费电子时代](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103342444250633",
-      "url": "https://www.36kr.com/p/4103342444250633",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[火了半年的RSI，还撑不起一门生意](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "定焦One",
-      "url": "https://www.36kr.com/user/13251860",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103282203957124",
-      "url": "https://www.36kr.com/p/4103282203957124",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[便利店不再只卖“距离”：哪条转型路径更能跑通？](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "新零售的新发展",
-      "url": "https://www.36kr.com/motif/327685816321",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4102975629903368",
-      "url": "https://www.36kr.com/p/4102975629903368",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "36氪产业创新",
-      "url": "https://www.36kr.com/user/19630955",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103374532577025",
-      "url": "https://www.36kr.com/p/4103374532577025",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "未来城不落",
-      "url": "https://www.36kr.com/user/991026445",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4102988259641096",
-      "url": "https://www.36kr.com/p/4102988259641096",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[卢策吾：在模型狂热的年代，寻找造模型的母机 | 2026 AIE电子展](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4102985049392899",
-      "url": "https://www.36kr.com/p/4102985049392899",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[陈卫：别只盯着 GPU，算、存、传、电是一条链 | 2026 AIE 电子展](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103370631005698",
-      "url": "https://www.36kr.com/p/4103370631005698",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[平谷线河北段票价出炉 最低3元](https://www",
+      "description": "[中国绿发举办第二届品牌开放日暨绿色发展成果发布会](https://www",
       "category": "中文媒体"
     },
     {
@@ -22544,53 +22373,17 @@
       "category": "中文媒体"
     },
     {
-      "title": "4102980315760389",
-      "url": "https://www.36kr.com/p/4102980315760389",
+      "title": "4104792107845378",
+      "url": "https://www.36kr.com/p/4104792107845378",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[安德烈·海姆：从一块胶带，到AI的下一道门槛 | 2026AIE电子展](https://www",
+      "description": "[盯了300天找不出一个爆款，iOS畅销榜还有参考价值吗？](https://www",
       "category": "中文媒体"
     },
     {
-      "title": "4102982960367367",
-      "url": "https://www.36kr.com/p/4102982960367367",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[陈新：从五十多年到六年，科创与产创为什么要融为一体 | 2026AIE电子展](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4102986714547971",
-      "url": "https://www.36kr.com/p/4102986714547971",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[宋永华：两条时钟错开的曲线，AI与能源如何协同进化 | 2026AIE电子展](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4102989633619457",
-      "url": "https://www.36kr.com/p/4102989633619457",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[郭彦东：在机器人进厂之前，先学会做一杯咖啡 | 2026AIE电子展](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103192476812807",
-      "url": "https://www.36kr.com/p/4103192476812807",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[2027年，出海企业如何打赢新兴市场「突围战」？｜超级会氪厅](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "创变者俱乐部",
-      "url": "https://www.36kr.com/user/5807859",
+      "title": "游戏圈大事件",
+      "url": "https://www.36kr.com/motif/327687553025",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22598,17 +22391,17 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103295478679045",
-      "url": "https://www.36kr.com/p/4103295478679045",
+      "title": "4104824104912391",
+      "url": "https://www.36kr.com/p/4104824104912391",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[唯一入选《自然》2026年度科学人物的中国人，黄燕萍到底发现了个啥？](https://www",
+      "description": "[国产工业CT龙头俐玛精测融资数亿元，AI硬件产业链资本集体入局](https://www",
       "category": "中文媒体"
     },
     {
-      "title": "4103320413029889",
-      "url": "https://www.36kr.com/p/4103320413029889",
+      "title": "36氪品牌",
+      "url": "https://www.36kr.com/user/1895115459",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22616,8 +22409,17 @@
       "category": "中文媒体"
     },
     {
-      "title": "IC实验室",
-      "url": "https://www.36kr.com/user/14277937",
+      "title": "4104795641234948",
+      "url": "https://www.36kr.com/p/4104795641234948",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[从硅谷少年到情感陪伴机器人创业者，他想让机器主动理解人｜36氪首发](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "少数派的未来猜想",
+      "url": "https://www.36kr.com/motif/327688601601",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22625,30 +22427,246 @@
       "category": "中文媒体"
     },
     {
-      "title": "4103331444328201",
-      "url": "https://www.36kr.com/p/4103331444328201",
+      "title": "4104771955852805",
+      "url": "https://www.36kr.com/p/4104771955852805",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[8位华人拿下NeurIPS最佳论文，上交大、浙大校友在列，14B性能反超671B DeepSeek](https://www",
+      "description": "[全球一级市场募资重构：专项基金取代盲池成主流](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104631859746439",
+      "url": "https://www.36kr.com/p/4104631859746439",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[2027年营收要上一个台阶，别把这3类人用反了](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "管理人指南",
+      "url": "https://www.36kr.com/motif/327686455297",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104746062448392",
+      "url": "https://www.36kr.com/p/4104746062448392",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[揭秘AI短剧肖像侵权灰产：几千到几万元，“撞脸素人”按项目打包授权](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104756866500097",
+      "url": "https://www.36kr.com/p/4104756866500097",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[“中产神裤”宣布裁员：利润跌三成，放弃“造鞋梦”](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "关于消费的一切",
+      "url": "https://www.36kr.com/motif/327685832705",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104727827842560",
+      "url": "https://www.36kr.com/p/4104727827842560",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "iBrandi品创",
+      "url": "https://www.36kr.com/user/5567377",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104773548611460",
+      "url": "https://www.36kr.com/p/4104773548611460",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[给AI「喂料」的公司，被百度腾讯抄了后路](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "奇点研究社",
+      "url": "https://www.36kr.com/user/5478488",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104471914857992",
+      "url": "https://www.36kr.com/p/4104471914857992",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[不到5小时，Claude找到一颗新候选矮行星](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104605490464513",
+      "url": "https://www.36kr.com/p/4104605490464513",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[50多年编程神作遭 AI 疯狂纠错，88岁图灵奖得主被迫“闭门谢客”：“我永远也追不上了”](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "极客邦科技InfoQ",
+      "url": "https://www.36kr.com/user/323686438",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104666712393224",
+      "url": "https://www.36kr.com/p/4104666712393224",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104616189023881",
+      "url": "https://www.36kr.com/p/4104616189023881",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[家电行业，患上“国补综合症”？](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "螺旋实验室",
+      "url": "https://www.36kr.com/user/11531836",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104680701826695",
+      "url": "https://www.36kr.com/p/4104680701826695",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[超过三星的国产芯片巨头，想再赌赢一次](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "芯片领域新鲜事",
+      "url": "https://www.36kr.com/motif/327687946241",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104690026448644",
+      "url": "https://www.36kr.com/p/4104690026448644",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[特斯拉与SpaceX终止合并谈判，马斯克当日账面浮亏约3882亿](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104686418036484",
+      "url": "https://www.36kr.com/p/4104686418036484",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[爱奇艺需要的不只是一部新《狂飙》](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104642181138181",
+      "url": "https://www.36kr.com/p/4104642181138181",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[为什么越来越多的便利店，开始卖烤肠了？](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104650146711044",
+      "url": "https://www.36kr.com/p/4104650146711044",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[英伟达和OpenAI联手，想让你的AI也能“携号转网”](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "财富增长指南",
+      "url": "https://www.36kr.com/motif/1654011966912645",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "远川投资评论",
+      "url": "https://www.36kr.com/user/5294208",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
       "category": "中文媒体"
     },
     {
       "title": "查看更多资讯",
-      "url": "https://www.36kr.com/information/web_news/latest?anchor=4103331444328201",
+      "url": "https://www.36kr.com/information/web_news/latest?anchor=4104653735855617",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "最新快讯  腾讯云：2027年1月1日起，TDSQL Boundless内存及存储调价",
+      "description": "最新快讯  永辉超市发布YH ROOTS源头标准  2分钟前",
       "category": "中文媒体"
     },
     {
-      "title": "6396564",
+      "title": "2026脉脉MAX年度职场力量盛典",
+      "url": "https://www.36kr.com/live/4101867441095687",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "开播时间  12-10 17:00  企业号 换一换  [",
+      "category": "中文媒体"
+    },
+    {
+      "title": "行业新知 跨行业资讯精选，快人一步，知新知远。",
       "url": "https://www.36kr.com/user/6396564",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[行业新知 跨行业资讯精选，快人一步，知新知远。](https://www",
+      "description": "最近发布了：  [异构计算不再只比算力，国产芯片换了一条路](https://www",
       "category": "中文媒体"
     },
     {
@@ -22679,17 +22697,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4102817147684361",
-      "url": "https://www.36kr.com/p/4102817147684361",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[8点1氪丨优衣库回应VOGUE穿搭挑战争议；袁记云饺在港交所挂牌上市；全球亿万富豪人数首次突破3000人](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4101852503737600",
-      "url": "https://www.36kr.com/p/4101852503737600",
+      "title": "8点1氪丨马斯克将向遇袭身亡中国公民梁杰财捐款；英伟达股东就黄仁勋复职起诉董事会；中国黄金储备跃居全球第三",
+      "url": "https://www.36kr.com/p/4104239164556802",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22697,8 +22706,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4101960032666880",
-      "url": "https://www.36kr.com/p/4101960032666880",
+      "title": "字节组织巨震，一切都指向“在AI上必须要赢”",
+      "url": "https://www.36kr.com/p/4104383594759937",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22706,17 +22715,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4102963173033479",
-      "url": "https://www.36kr.com/p/4102963173033479",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[突发，黎曼猜想后，Anthropic数学家又攻克ABC猜想？数论半壁江山倒了](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4102014910612480",
-      "url": "https://www.36kr.com/p/4102014910612480",
+      "title": "做「拼多多版的张雪峰」，这家公司融到了2000万",
+      "url": "https://www.36kr.com/p/4103361558464000",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22724,17 +22724,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4102170943506176",
-      "url": "https://www.36kr.com/p/4102170943506176",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[中产爱上“始祖鸟平替”？没有大LOGO、要卖6000元，品牌年入57亿](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4103048019937028",
-      "url": "https://www.36kr.com/p/4103048019937028",
+      "title": "刚刚，Nano Banana 3炸场，这次直接瞄准Photoshop？",
+      "url": "https://www.36kr.com/p/4104195613853443",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22742,12 +22733,39 @@
       "category": "中文媒体"
     },
     {
-      "title": "4102840678647561",
-      "url": "https://www.36kr.com/p/4102840678647561",
+      "title": "刚刚，小扎放出最小模型，只花1%，编程反超自家旗舰",
+      "url": "https://www.36kr.com/p/4104368138520327",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[OpenAI首席科学家罕见预警，AI预训练大爆发在即，人类必须设立停止点](https://www",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4103498020750853",
+      "url": "https://www.36kr.com/p/4103498020750853",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[如果美国的AI泡沫破了，中国的AI泡沫也会破](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4104206179665671",
+      "url": "https://www.36kr.com/p/4104206179665671",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[智驾要收费了？真正改口的只有一家](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4103528162133511",
+      "url": "https://www.36kr.com/p/4103528162133511",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[段永平说码农工作没了，初级岗位早已暴跌40%](https://www",
       "category": "中文媒体"
     },
     {
@@ -22796,5 +22814,5 @@
       "category": "中文媒体"
     }
   ],
-  "recentCount": 7
+  "recentCount": 13
 }
