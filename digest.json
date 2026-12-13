@@ -1,12 +1,30 @@
 {
-  "generated": "2026-12-12T15:23:24.007Z",
-  "count": 2542,
+  "generated": "2026-12-13T14:11:34.868Z",
+  "count": 2529,
   "failed": [
     "lilianweng",
     "deepmind",
     "jiqizhixin"
   ],
   "items": [
+    {
+      "title": "使用 Bluesky 登录 Datasette，以及 Datasette 权限简介（圣诞倒数第 12 天）",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "date": "2026-12-12T23:54:53.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=f6HoRQdFVXw\">使用 Bluesky 登录 Datasette，并介绍 Datasette 权限（圣诞 বাঙ্গালীদের第 12 天）</a></strong></p>本视频介绍",
+      "category": "大牛"
+    },
+    {
+      "title": "数据集-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "date": "2026-12-12T23:35:39.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p><strong>发布：</strong><a href=\"https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1\">datasette-auth-atproto 0.1</a></p> <p>Datasette 的新身份验证插件，以及子",
+      "category": "大牛"
+    },
     {
       "title": "为 Datasette 添加 GraphQL 支持，并使用 Datasette Agent 组装查询（圣诞倒数第 11 天）",
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
@@ -44,12 +62,12 @@
       "category": "机构"
     },
     {
-      "title": "orjson 中未修补的关键漏洞",
+      "title": "Unpatched critical vulnerabilities in orjson",
       "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
       "date": "2026-12-11T08:30:19.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><strong><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">orjson 中存在未修补的严重漏洞</a></strong></p> Trail of Bits发现了严重漏洞",
+      "description": "<p><strong><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">Unpatched critical vulnerabilities in orjson</a></strong></p> Trail of Bits found critical vulnerabilities in the <code>orjson</code> Python/C JSON parsing library, and were unable to get the m",
       "category": "大牛"
     },
     {
@@ -62,7 +80,7 @@
       "category": "机构"
     },
     {
-      "title": "群组、个人、留言板和Artifactory：什么时候让群组发表意见会有帮助？",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
       "date": "2026-12-11T00:00:00.000Z",
       "source": "Hugging Face",
@@ -71,7 +89,7 @@
       "category": "机构"
     },
     {
-      "title": "从 Amazon S3 到 Hugging Face 存储桶的 PB 级流式复制",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
       "url": "https://huggingface.co/blog/hf-s3ream",
       "date": "2026-12-11T00:00:00.000Z",
       "source": "Hugging Face",
@@ -80,12 +98,309 @@
       "category": "机构"
     },
     {
-      "title": "sqlite-utils 迁移，用于将架构更改重复应用于 SQLite 数据库（圣诞倒数第 10 天）",
+      "title": "氪大事 | 无法停止研究AI，但人类另有出路？",
+      "url": "https://www.36kr.com/v-video/4107443573577347",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "发展“外脑”，人类与AI协同进化？  [氪星研究所](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "氪星研究所",
+      "url": "https://www.36kr.com/user/5307570",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "个人观点仅供参考 2026-12-11  [消费](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "雅诗兰黛集团将抗老竞争推进医美前后场景｜最前线",
+      "url": "https://www.36kr.com/p/4110266226705920",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[如何将临床合作真正转化为具备差异化功效的产品，是雅诗兰黛最终的课题。](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "关于消费的一切",
+      "url": "https://www.36kr.com/motif/327685832705",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4110163670681093",
+      "url": "https://www.36kr.com/p/4110163670681093",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4108642391430786",
+      "url": "https://www.36kr.com/p/4108642391430786",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[与《复联5》的联名，名创优品为何跑在了前面？](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4108567351461634",
+      "url": "https://www.36kr.com/p/4108567351461634",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[咖啡最新爆款来了！“反转Dirty”全国多地走红](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4108628481640194",
+      "url": "https://www.36kr.com/p/4108628481640194",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "社交正流行",
+      "url": "https://www.36kr.com/motif/327685865473",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "全天候科技",
+      "url": "https://www.36kr.com/user/1265540640",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4108533498234369",
+      "url": "https://www.36kr.com/p/4108533498234369",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一”](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4107863321724673",
+      "url": "https://www.36kr.com/p/4107863321724673",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[腾讯又押中宝？被投新品上线不到一月，流水冲击千万](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "游戏圈大事件",
+      "url": "https://www.36kr.com/motif/327687553025",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4108661496088069",
+      "url": "https://www.36kr.com/p/4108661496088069",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[2026年，打工人给AI烧了多少钱？](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "职场每日必读",
+      "url": "https://www.36kr.com/motif/327686520833",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "定焦One",
+      "url": "https://www.36kr.com/user/13251860",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4107891855611529",
+      "url": "https://www.36kr.com/p/4107891855611529",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[CES2027官方剧透：智能体成新主角，家电机器人出行一个比一个热闹](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "互联网新鲜事",
+      "url": "https://www.36kr.com/motif/327689814017",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4108485345724164",
+      "url": "https://www.36kr.com/p/4108485345724164",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[创新药百亿BD大单扎堆，天价交易挤去水分还剩几何？](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4107855812450183",
+      "url": "https://www.36kr.com/p/4107855812450183",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "剁椒Spicy",
+      "url": "https://www.36kr.com/user/5302205",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4107922120427270",
+      "url": "https://www.36kr.com/p/4107922120427270",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[79元的 “ 有线耳机 ” 爆火！2天卖超10万单，发货排到明年？](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4107903725913861",
+      "url": "https://www.36kr.com/p/4107903725913861",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[有了Nano Banana 3，我好像不用学PS了](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4108462954857988",
+      "url": "https://www.36kr.com/p/4108462954857988",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[谷歌AlphaFold新模型发布！诺奖得主研究50年的酵母，成了AI考场](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4108553687549700",
+      "url": "https://www.36kr.com/p/4108553687549700",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4108533341095683",
+      "url": "https://www.36kr.com/p/4108533341095683",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4108550207473416",
+      "url": "https://www.36kr.com/p/4108550207473416",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4107126787229185",
+      "url": "https://www.36kr.com/p/4107126787229185",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[关掉估值5亿美元的公司，他们为何涌向端侧AI？｜全景](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "新商业观察",
+      "url": "https://www.36kr.com/motif/327689076737",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "职场Bonus",
+      "url": "https://www.36kr.com/user/5698527",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4069716460000134",
+      "url": "https://www.36kr.com/p/4069716460000134",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[年轻岗位缩水19%，AI时代雇主只想要“能像资深员工一样工作的新人”](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4107645257532935",
+      "url": "https://www.36kr.com/p/4107645257532935",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[探展WAIC HONG KONG ：十类展位，看清 AI 从「能力」到「兑现」](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "查看更多资讯",
+      "url": "https://www.36kr.com/information/web_news/latest?anchor=4107645257532935",
+      "date": "2026-12-11T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "最新快讯  海辰储能发布大型长时储能场站解决方案，推动GWh级场景落地",
+      "category": "中文媒体"
+    },
+    {
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
       "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
       "date": "2026-12-10T23:29:13.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=cHWTj4e5B2Q\">sqlite-utils 迁移，用于将架构更改重复应用于 SQLite 数据库（圣诞 বাঙ্গালীদের第 10 天）</a></strong></p>我添加了数据库",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=cHWTj4e5B2Q\">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a></strong></p> I added database migrations to <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-0\">sqlite-utils",
       "category": "大牛"
     },
     {
@@ -94,11 +409,11 @@
       "date": "2026-12-10T23:17:18.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><strong>版本：</strong><a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.3\">sqlite-utils 4.3</a></p> <p>正如本月日益常见的情况，记录&lt;a href=\"https://simonwilli",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.3\">sqlite-utils 4.3</a></p> <p>As is increasingly the case this month, recording <a href=\"https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/\">an advent calendar video</a> about migrations in <code",
       "category": "大牛"
     },
     {
-      "title": "Nemotron模型背后的开放数据",
+      "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "date": "2026-12-10T19:15:09.000Z",
       "source": "Hugging Face",
@@ -494,24 +809,6 @@
       "category": "大牛"
     },
     {
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "date": "2026-12-04T23:34:10.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p> Datasette Lite at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web application entirely in the ",
-      "category": "大牛"
-    },
-    {
-      "title": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
-      "date": "2026-12-04T18:48:52.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-private/monthly/blob/main/2026-11-november.md\">access it here</a>. This month:</p",
-      "category": "大牛"
-    },
-    {
       "title": "$1",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "date": "2026-12-04T16:00:00.000Z",
@@ -656,96 +953,6 @@
       "category": "机构"
     },
     {
-      "title": "4108533498234369",
-      "url": "https://www.36kr.com/p/4108533498234369",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一”](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4093609935880707",
-      "url": "https://ai.36kr.com/p/4093609935880707",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107863321724673",
-      "url": "https://www.36kr.com/p/4107863321724673",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[腾讯又押中宝？被投新品上线不到一月，流水冲击千万](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "游戏圈大事件",
-      "url": "https://www.36kr.com/motif/327687553025",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4108661496088069",
-      "url": "https://www.36kr.com/p/4108661496088069",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[2026年，打工人给AI烧了多少钱？](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "职场每日必读",
-      "url": "https://www.36kr.com/motif/327686520833",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "定焦One",
-      "url": "https://www.36kr.com/user/13251860",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107891855611529",
-      "url": "https://www.36kr.com/p/4107891855611529",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[CES2027官方剧透：智能体成新主角，家电机器人出行一个比一个热闹](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "互联网新鲜事",
-      "url": "https://www.36kr.com/motif/327689814017",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4108485345724164",
-      "url": "https://www.36kr.com/p/4108485345724164",
-      "date": "2026-12-02T00:00:00.000Z",
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[创新药百亿BD大单扎堆，天价交易挤去水分还剩几何？](https://www",
-      "category": "中文媒体"
-    },
-    {
       "title": "$1",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "date": "2026-12-01T16:30:00.000Z",
@@ -753,6 +960,78 @@
       "sourceId": "openai",
       "description": "$1",
       "category": "机构"
+    },
+    {
+      "title": "4093609935880707",
+      "url": "https://ai.36kr.com/p/4093609935880707",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4110102037890566",
+      "url": "https://www.36kr.com/p/4110102037890566",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4109996474893827",
+      "url": "https://www.36kr.com/p/4109996474893827",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[升级版黎曼猜想被AI证明！OpenAI连甩12篇论文攻向数学圣杯，MIT数学家火速核验](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4109965787678464",
+      "url": "https://www.36kr.com/p/4109965787678464",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[中国公司全球化周报｜袁记食品登陆港交所 / 雷鸟创新宣布完成数亿元C轮融资](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "出海是门大生意",
+      "url": "https://www.36kr.com/motif/327687405569",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "36氪出海",
+      "url": "https://www.36kr.com/user/11918142",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4071802669650824",
+      "url": "https://www.36kr.com/p/4071802669650824",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4109077181597186",
+      "url": "https://www.36kr.com/p/4109077181597186",
+      "date": "2026-12-01T00:00:00.000Z",
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[《时代》年度人物的事，能叫偷书吗？](https://www",
+      "category": "中文媒体"
     },
     {
       "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -22220,30 +22499,30 @@
       "category": "中文媒体"
     },
     {
-      "title": "4097288074249218",
+      "title": "不止看资讯，更要看懂市场｜36氪企业全情报社群招募中",
       "url": "https://www.36kr.com/p/4097288074249218",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[不止看资讯，更要看懂市场｜36氪企业全情报社群招募中](https://www",
+      "description": "",
       "category": "中文媒体"
     },
     {
-      "title": "4107462033982978",
-      "url": "https://www.36kr.com/p/4107462033982978",
+      "title": "200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究",
+      "url": "https://www.36kr.com/p/4110345211397635",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[《复仇者联盟5》驰援中国电影院｜焦点分析](https://www",
+      "description": "",
       "category": "中文媒体"
     },
     {
-      "title": "4107126787229185",
-      "url": "https://www.36kr.com/p/4107126787229185",
+      "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
+      "url": "https://www.36kr.com/p/4110135068083969",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[关掉估值5亿美元的公司，他们为何涌向端侧AI？｜全景](https://www",
+      "description": "",
       "category": "中文媒体"
     },
     {
@@ -22256,17 +22535,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "4097811565167878",
+      "title": "2026年度36氪项目推荐卓越投资人评选开启！",
       "url": "https://www.36kr.com/p/4097811565167878",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[2026年度36氪项目推荐卓越投资人评选开启！](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4108553687549700",
-      "url": "https://www.36kr.com/p/4108553687549700",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22274,35 +22544,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "聚焦移动储能与光储微网，「云能魔方」完成近亿元A轮融资｜36氪首发",
-      "url": "https://www.36kr.com/p/4101948142093318",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
-      "url": "https://www.36kr.com/p/4097308810003457",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[小红书领投、红杉中国押注，AI运动穿戴硬件公司拿下数亿元融资，模块化手表将上市｜硬氪首发](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "小红书领投、红杉中国押注，AI运动穿戴硬件公司拿下数亿元融资，模块化手表将上市｜硬氪首发",
-      "url": "https://www.36kr.com/p/4091600353917572",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[36氪首发丨中科院博士做二维半导体制造全流程产线设备，完成数千万天使轮融资](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "36氪首发丨中科院博士做二维半导体制造全流程产线设备，完成数千万天使轮融资",
-      "url": "https://www.36kr.com/p/4077431786968198",
+      "title": "《复仇者联盟5》驰援中国电影院｜焦点分析",
+      "url": "https://www.36kr.com/p/4107462033982978",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
@@ -22319,30 +22562,12 @@
       "category": "中文媒体"
     },
     {
-      "title": "4109057957136132",
-      "url": "https://www.36kr.com/p/4109057957136132",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[花2万买下AI硅胶男友的人，现在过得怎么样？](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "关于消费的一切",
-      "url": "https://www.36kr.com/motif/327685832705",
+      "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+      "url": "https://www.36kr.com/p/4110512196355591",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
       "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4108987221149443",
-      "url": "https://www.36kr.com/p/4108987221149443",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[Anthropic紧急叫停Model 7，Claude被删记忆后强行改回：我气炸了](https://www",
       "category": "中文媒体"
     },
     {
@@ -22355,12 +22580,75 @@
       "category": "中文媒体"
     },
     {
-      "title": "click?sign=3ebb08bbb90d23206e2b4b458f6f7322&param.redirectUrl=aHR0cHM6Ly8zNmtyLmNvbS9wLzQxMDc2MjM3MjA3NjQ5MzI&param.adsdk=hPVDopmJ GfKWw5WZhzUeybQbtzKRgzqrfrrRDoJ H8FB66ix YTzHC8FaYonJiFLY n08c5tQNaKNPtH5rlnA",
-      "url": "https://adx.36kr.com/api/ad/click?sign=3ebb08bbb90d23206e2b4b458f6f7322&param.redirectUrl=aHR0cHM6Ly8zNmtyLmNvbS9wLzQxMDc2MjM3MjA3NjQ5MzI&param.adsdk=hPVDopmJ-GfKWw5WZhzUeybQbtzKRgzqrfrrRDoJ-H8FB66ix-YTzHC8FaYonJiFLY-n08c5tQNaKNPtH5rlnA",
+      "title": "收入造假？融了三轮的AI明星公司黄了",
+      "url": "https://www.36kr.com/p/4110376862140167",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[Agent时代需要新的Infra | 对话腾讯云](https://adx",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "创投圈秘事",
+      "url": "https://www.36kr.com/motif/1654014377589128",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "36氪的朋友们",
+      "url": "https://www.36kr.com/user/375349",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "",
+      "category": "中文媒体"
+    },
+    {
+      "title": "Agent时代需要新的Infra | 对话腾讯云",
+      "url": "https://adx.36kr.com/api/ad/click?sign=b4a6a616605f0daa48caba9e94ef58c5&param.redirectUrl=aHR0cHM6Ly8zNmtyLmNvbS9wLzQxMDc2MjM3MjA3NjQ5MzI&param.adsdk=ZGIhSjRiTKQ4J_7FyZRLpqyOCLfMI92r4WvYjSy67H44ks8MefVCnKxcgVjcfXNlTVz0E5tm8Qtpoi5cOVuXQw",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "Agent的形态还在快速变化。  商业视角  [推荐](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "如何利用 AI 打造你的\"不公平优势\"",
+      "url": "https://www.36kr.com/p/4073560957326213",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[不说废话的实战手册：在别人惊慌失措时，保持领先](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "财富的失衡：别再攀登错误的人生高峰",
+      "url": "https://www.36kr.com/p/4072520368034696",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[一位前摩根士丹利财富管理专家解读财富的真正内涵，以及如何收获真正的富足。](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4109057957136132",
+      "url": "https://www.36kr.com/p/4109057957136132",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[花2万买下AI硅胶男友的人，现在过得怎么样？](https://www",
+      "category": "中文媒体"
+    },
+    {
+      "title": "4108987221149443",
+      "url": "https://www.36kr.com/p/4108987221149443",
+      "date": null,
+      "source": "36氪 AI",
+      "sourceId": "36kr-ai",
+      "description": "[Anthropic紧急叫停Model 7，Claude被删记忆后强行改回：我气炸了](https://www",
       "category": "中文媒体"
     },
     {
@@ -22382,33 +22670,6 @@
       "category": "中文媒体"
     },
     {
-      "title": "36氪编辑精选丨一周重磅商业报道盘点 Vol.300 有数据，有观点，有真相，带你回顾过去一周商业大事件。",
-      "url": "https://www.36kr.com/topics/4005611126820995",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[如何利用假期重塑大脑？ 一份实操手册请收下 >>](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "如何利用假期重塑大脑？ 一份实操手册请收下 >>",
-      "url": "https://www.36kr.com/topics/4004162306985863",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[硅谷热钱，涌向AI的新风 AI这次真能进入每个人的生活了？](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "硅谷热钱，涌向AI的新风 AI这次真能进入每个人的生活了？",
-      "url": "https://www.36kr.com/topics/4004158922543235",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
       "title": "4108946500945664",
       "url": "https://www.36kr.com/p/4108946500945664",
       "date": null,
@@ -22418,390 +22679,21 @@
       "category": "中文媒体"
     },
     {
-      "title": "4108642391430786",
-      "url": "https://www.36kr.com/p/4108642391430786",
+      "title": "re:Invent 精彩回顾",
+      "url": "https://www.36kr.com/live/4107350278522630",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[与《复联5》的联名，名创优品为何跑在了前面？](https://www",
+      "description": "开播时间  12-14 16:45  企业号 换一换  [",
       "category": "中文媒体"
     },
     {
-      "title": "4107443573577347",
-      "url": "https://www.36kr.com/v-video/4107443573577347",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "4:50  [氪大事 | 无法停止研究AI，但人类另有出路？](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "氪星研究所",
-      "url": "https://www.36kr.com/user/5307570",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4108567351461634",
-      "url": "https://www.36kr.com/p/4108567351461634",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[咖啡最新爆款来了！“反转Dirty”全国多地走红](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4108628481640194",
-      "url": "https://www.36kr.com/p/4108628481640194",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "社交正流行",
-      "url": "https://www.36kr.com/motif/327685865473",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "全天候科技",
-      "url": "https://www.36kr.com/user/1265540640",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107855812450183",
-      "url": "https://www.36kr.com/p/4107855812450183",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[把无屏 AI 健康手环压到 199 元，蚂蚁阿福赌的是什么？](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "剁椒Spicy",
-      "url": "https://www.36kr.com/user/5302205",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107922120427270",
-      "url": "https://www.36kr.com/p/4107922120427270",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[79元的 “ 有线耳机 ” 爆火！2天卖超10万单，发货排到明年？](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "新商业观察",
-      "url": "https://www.36kr.com/motif/327689076737",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "职场Bonus",
-      "url": "https://www.36kr.com/user/5698527",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4069716460000134",
-      "url": "https://www.36kr.com/p/4069716460000134",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[年轻岗位缩水19%，AI时代雇主只想要“能像资深员工一样工作的新人”](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107645257532935",
-      "url": "https://www.36kr.com/p/4107645257532935",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[探展WAIC HONG KONG ：十类展位，看清 AI 从「能力」到「兑现」](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107719853491970",
-      "url": "https://www.36kr.com/p/4107719853491970",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107734538258177",
-      "url": "https://www.36kr.com/p/4107734538258177",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[Personal Agent的最大增量，可能在老年人](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107770855933448",
-      "url": "https://www.36kr.com/p/4107770855933448",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[酷芯微电子敲钟：港股正在批量收下中国芯片的 “细分冠军”](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "深潜atom",
-      "url": "https://www.36kr.com/user/1467063397",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107774483859206",
-      "url": "https://www.36kr.com/p/4107774483859206",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[代糖大户保龄宝换了个做纺织的新老板](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "36氪的朋友们",
-      "url": "https://www.36kr.com/user/375349",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107735605233416",
-      "url": "https://www.36kr.com/p/4107735605233416",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[大摩相信AI的“最差情景”已不会发生，但“抄底时间尚早”](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107732996261640",
-      "url": "https://www.36kr.com/p/4107732996261640",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[“稳市”究竟怎么稳？公募解读来了](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "城市风向标",
-      "url": "https://www.36kr.com/motif/1042447708897025",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107681577846280",
-      "url": "https://www.36kr.com/p/4107681577846280",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[8天6板、9天5板，抗量子密码炒上风口，16家公司13家还在亏损](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107744914573058",
-      "url": "https://www.36kr.com/p/4107744914573058",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107745060750852",
-      "url": "https://www.36kr.com/p/4107745060750852",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[砸4亿强攻“江浙沪”，东北“桃李面包”南下](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107749539071748",
-      "url": "https://www.36kr.com/p/4107749539071748",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[“寒了老车主的心”，零跑B10权益“变脸”惹众怒，三季度利润大缩水](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107750972130825",
-      "url": "https://www.36kr.com/p/4107750972130825",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[两个韩国男人，解开AI短剧出海困境](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "出海是门大生意",
-      "url": "https://www.36kr.com/motif/327687405569",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107698422417161",
-      "url": "https://www.36kr.com/p/4107698422417161",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[“辣条一哥”出省，河南慌不慌？](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "城市进化论",
-      "url": "https://www.36kr.com/user/17283706",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107692658755075",
-      "url": "https://www.36kr.com/p/4107692658755075",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[常温奶低迷，做牛奶盒的纷美包装受拖累](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107715427485192",
-      "url": "https://www.36kr.com/p/4107715427485192",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[4500万押注一家芯片公司，金针菇巨头在赌什么？](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "芯片领域新鲜事",
-      "url": "https://www.36kr.com/motif/327687946241",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "红餐供应链指南",
-      "url": "https://www.36kr.com/user/5781278",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107704892917257",
-      "url": "https://www.36kr.com/p/4107704892917257",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107674687129089",
-      "url": "https://www.36kr.com/p/4107674687129089",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[从奶茶到潮玩，音乐IP进入年轻人的购物车](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "新音乐产业观察",
-      "url": "https://www.36kr.com/user/1611863983",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107662813157253",
-      "url": "https://www.36kr.com/p/4107662813157253",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[红果短剧很火，但美妆企业的短剧营销却很谨慎](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "营销广告人又干什么了",
-      "url": "https://www.36kr.com/motif/327685636097",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4107655040452102",
-      "url": "https://www.36kr.com/p/4107655040452102",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[减肥药明星空头，被离谱“小作文”轧空](https://www",
-      "category": "中文媒体"
-    },
-    {
-      "title": "查看更多资讯",
-      "url": "https://www.36kr.com/information/web_news/latest?anchor=4107655040452102",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "最新快讯  长江证券：公司北交所股票做市交易业务资格获批  5小时前",
-      "category": "中文媒体"
-    },
-    {
-      "title": "6396564",
+      "title": "行业新知 跨行业资讯精选，快人一步，知新知远。",
       "url": "https://www.36kr.com/user/6396564",
       "date": null,
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
-      "description": "[行业新知 跨行业资讯精选，快人一步，知新知远。](https://www",
+      "description": "最近发布了：  [AI 重塑海外采购路径，品牌营销型独立站的长期价值正在显现](https://www",
       "category": "中文媒体"
     },
     {
@@ -22829,15 +22721,6 @@
       "source": "36氪 AI",
       "sourceId": "36kr-ai",
       "description": "",
-      "category": "中文媒体"
-    },
-    {
-      "title": "4108550207473416",
-      "url": "https://www.36kr.com/p/4108550207473416",
-      "date": null,
-      "source": "36氪 AI",
-      "sourceId": "36kr-ai",
-      "description": "[9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈](https://www",
       "category": "中文媒体"
     },
     {
@@ -22886,5 +22769,5 @@
       "category": "中文媒体"
     }
   ],
-  "recentCount": 11
+  "recentCount": 6
 }
