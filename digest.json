@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T06:53:14.242Z",
+  "generated": "2026-12-28T07:47:23.172Z",
   "count": 1640,
   "failed": [
     "lilianweng",
@@ -10,39 +10,66 @@
   ],
   "items": [
     {
-      "title": "引用 Anthropic 的 Sholto Douglas 的话",
+      "title": "使用静态站点生成器发布 Git 存储库",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "date": "2026-12-27T12:25:25.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">使用静态站点生成器发布 Git 存储库</a></strong></p> Alex Chan 的可爱作品，他迁移了 <a href=\"https://alexwlc",
+      "category": "大牛"
+    },
+    {
+      "title": "结束与开始",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "date": "2026-12-27T11:54:04.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">结束与开始</a></strong></p> Armin Ronacher 对代理工程现状的年终回顾",
+      "category": "大牛"
+    },
+    {
+      "title": "你不能强迫人们解决问题：科林·珀西瓦尔访谈",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "date": "2026-12-27T10:05:56.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview wi",
+      "category": "大牛"
+    },
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "date": "2026-12-26T05:10:47.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 有点极端——它是目前最智能的模型，但对规则、法律和防护措施也过于谨慎。",
+      "description": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=\"https:",
       "category": "大牛"
     },
     {
-      "title": "鹈鹕铜管乐队圣诞颂歌",
+      "title": "Pelican brass band Christmas carols",
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "date": "2026-12-25T15:45:33.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p>为了庆祝圣诞节，我让Claude（Opus 5.6）创作了这个<a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">动画场景，描绘</a>了一支鹈鹕铜管乐队演奏经典曲目的情景。",
+      "description": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p> <p><a href=\"https://static.simonw",
       "category": "大牛"
     },
     {
-      "title": "我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
       "date": "2026-12-25T11:31:54.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）</a></strong></p>我构建和发布的完整流程",
+      "description": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p> My full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">dat",
       "category": "大牛"
     },
     {
-      "title": "数据集迷你图 0.1",
+      "title": "datasette-sparklines 0.1",
       "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
       "date": "2026-12-25T08:57:27.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><strong>发布：</strong><a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p> <p>我在录制&lt;a href=\"https://simonw时开发的插件",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p> <p>The plugin I built while recording <a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\">this video</a>.</p> <p><img alt=\"A table with n",
       "category": "大牛"
     },
     {
@@ -433,15 +460,6 @@
       "category": "大牛"
     },
     {
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "date": "2026-12-17T21:14:21.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p> Today's <a href=\"https://datasette.io/advent\">Datasette Advent</a> video is the first by a guest presenter: frequen",
-      "category": "大牛"
-    },
-    {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "date": "2026-12-17T19:24:18.000Z",
@@ -467,24 +485,6 @@
       "sourceId": "openai",
       "description": "$1",
       "category": "机构"
-    },
-    {
-      "title": "datasette-enrichments-re2 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "date": "2026-12-17T01:02:01.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0\">datasette-enrichments-re2 0.2a0</a></p> <p>Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's <a href=\"\">re2</a> library.</p> <",
-      "category": "大牛"
-    },
-    {
-      "title": "re2-pyodide v1.1.20261208",
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "date": "2026-12-17T00:42:42.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208\">re2-pyodide v1.1.20261208</a></p> <p>Google's <a href=\"https://github.com/google/re2\">re2</a> library provides a fast and safe regular expression implementation, designed to handle regular express",
-      "category": "大牛"
     },
     {
       "title": "$1",
@@ -14770,5 +14770,5 @@
       "category": "大牛"
     }
   ],
-  "recentCount": 4
+  "recentCount": 3
 }
