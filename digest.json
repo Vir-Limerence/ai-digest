@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T07:54:47.221Z",
+  "generated": "2026-12-30T07:39:50.296Z",
   "count": 1640,
   "failed": [
     "lilianweng",
@@ -10,30 +10,57 @@
   ],
   "items": [
     {
-      "title": "使用静态站点生成器发布 Git 存储库",
+      "title": "贾维斯",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "date": "2026-12-30T01:28:11.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p>使用 OpenAI 的 Skydive 在我的 Mac 上通过语音控制 Bambu Studio，大声描述一个简单的 3D 物体，然后它就会建模<em>并将模型发送到打印机</em>，这简直就是最像托尼·斯塔克的贾维斯体验。",
+      "category": "大牛"
+    },
+    {
+      "title": "引用 Amos Wenger 的话",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "date": "2026-12-30T01:19:23.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>我喜欢手写代码，就像我喜欢争论从零开始的索引优于从一开始的索引一样。",
+      "category": "大牛"
+    },
+    {
+      "title": "Datasette视频圣诞倒数日历回顾",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "date": "2026-12-29T20:24:35.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p>从12月1日到25日，我<a href=\"https://datasette.io/advent#2026\">每天发布一段简短的视频</a>，介绍我们过去一年为Datasette工具生态系统添加的一项功能。",
+      "category": "大牛"
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
       "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "date": "2026-12-27T12:25:25.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">使用静态站点生成器发布 Git 存储库</a></strong></p> Alex Chan 的可爱作品，他迁移了 <a href=\"https://alexwlc",
+      "description": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p> Lovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advan",
       "category": "大牛"
     },
     {
-      "title": "结束与开始",
+      "title": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
       "date": "2026-12-27T11:54:04.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">结束与开始</a></strong></p> Armin Ronacher 对代理工程现状的年终回顾",
+      "description": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p> Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p> <p>I share Armin's conce",
       "category": "大牛"
     },
     {
-      "title": "你不能强迫人们解决问题：科林·珀西瓦尔访谈",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
       "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
       "date": "2026-12-27T10:05:56.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">我对<a href=\"https://news.ycombinator.com/item?id=51035138\">你不能强迫人们解决问题：采访 wi 的评论</a>",
+      "description": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I ",
       "category": "大牛"
     },
     {
@@ -388,24 +415,6 @@
       "category": "机构"
     },
     {
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "date": "2026-12-18T07:10:13.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p> <p>I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are t",
-      "category": "大牛"
-    },
-    {
-      "title": "Quoting Gilad Edelman",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "date": "2026-12-18T00:27:27.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, unt",
-      "category": "大牛"
-    },
-    {
       "title": "$1",
       "url": "https://openai.com/business/customer-stories/qodo",
       "date": "2026-12-18T00:00:00.000Z",
@@ -449,15 +458,6 @@
       "sourceId": "huggingface",
       "description": "",
       "category": "机构"
-    },
-    {
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "date": "2026-12-17T22:32:19.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/fits-in-grand-canyon\">UK mountains in the Grand Canyon</a></p> <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the <a href=\"https://en.wikiped",
-      "category": "大牛"
     },
     {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
