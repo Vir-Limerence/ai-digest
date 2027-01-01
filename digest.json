@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T07:43:52.315Z",
+  "generated": "2027-01-01T07:54:05.531Z",
   "count": 1640,
   "failed": [
     "lilianweng",
@@ -10,6 +10,33 @@
   ],
   "items": [
     {
+      "title": "引用Ben Collins的话",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "date": "2027-01-01T01:39:12.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<blockquote cite=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\"><p>我做过的最好的新年愿望是在那一年，我发誓如果有一篇文章、一首歌、一个笑话、一幅画、一个电视节目",
+      "category": "大牛"
+    },
+    {
+      "title": "下核",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "date": "2026-12-31T23:47:39.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p><strong><a href=\"https://github.com/pithings/unkernel\">unkernel</a></strong></p> unkernel 将自己描述为“一个真正的 Linux 内核，编译为 WebAssembly”。这是来自&lt;a href=\"https:",
+      "category": "大牛"
+    },
+    {
+      "title": "Grok 5 和 River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "date": "2026-12-31T23:33:36.000Z",
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "description": "<p>今天是2026年的最后一天，两个不同的实验室正在赶制最后一个模型。</p><p>SpaceX 超级智能（他们采用了&lt;a href=\"https://simonwillison.net/2026/Nov/2/census-bureau-super",
+      "category": "大牛"
+    },
+    {
       "title": "引用海伦·托纳 (Helen Toner) 的话",
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "date": "2026-12-30T12:44:22.000Z",
@@ -19,30 +46,39 @@
       "category": "大牛"
     },
     {
-      "title": "贾维斯",
+      "title": "Jarvis",
       "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "date": "2026-12-30T01:28:11.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p>使用 OpenAI 的 Skydive 在我的 Mac 上通过语音控制 Bambu Studio，大声描述一个简单的 3D 物体，然后它会建模<em>并将模型发送到打印机</em>，这简直就是最像托尼·斯塔克的贾维斯体验。",
+      "description": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai<",
       "category": "大牛"
     },
     {
-      "title": "引用Amos Wenger的话",
+      "title": "Quoting Amos Wenger",
       "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
       "date": "2026-12-30T01:19:23.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>我确实喜欢手写代码，就像我喜欢就从零开始的索引优于从一开始的索引这一观点展开争论一样。",
+      "description": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no mat",
       "category": "大牛"
     },
     {
-      "title": "Datasette视频倒数日历回顾",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&apos;s Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "date": "2026-12-30T00:00:00.000Z",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "description": "",
+      "category": "机构"
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
       "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
       "date": "2026-12-29T20:24:35.000Z",
       "source": "Simon Willison",
       "sourceId": "simonwillison",
-      "description": "<p>从12月1日至25日，我<a href=\"https://datasette.io/advent#2026\">每天发布一段简短的视频</a>，介绍我们过去一年为Datasette工具生态系统添加的一项功能。",
+      "description": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospecti",
       "category": "大牛"
     },
     {
@@ -358,33 +394,6 @@
       "source": "Simon Willison",
       "sourceId": "simonwillison",
       "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p> <p>The other of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video<",
-      "category": "大牛"
-    },
-    {
-      "title": "datasette-open-data-search 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "date": "2026-12-18T19:54:46.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p> <p>One of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.",
-      "category": "大牛"
-    },
-    {
-      "title": "ijson-pyodide 3.6.0.post1",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "date": "2026-12-18T17:30:39.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p> <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Py",
-      "category": "大牛"
-    },
-    {
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "date": "2026-12-18T15:33:37.000Z",
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p> <p>A really simple Datasette plugin - here's the full implementation:</p> <pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">datasette",
       "category": "大牛"
     },
     {
@@ -3994,15 +4003,6 @@
       "source": "OpenAI Blog",
       "sourceId": "openai",
       "description": "$1",
-      "category": "机构"
-    },
-    {
-      "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
-      "url": "https://huggingface.co/blog/pwc-search",
-      "date": "2026-08-21T00:00:00.000Z",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "description": "",
       "category": "机构"
     },
     {
